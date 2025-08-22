@@ -1,0 +1,100 @@
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.animate-glow {
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    filter: drop-shadow(0 0 5px lime);
+  }
+
+  to {
+    filter: drop-shadow(0 0 20px lime);
+  }
+}
+
+.animate-glow {
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    filter: drop-shadow(0 0 5px lime);
+  }
+
+  to {
+    filter: drop-shadow(0 0 15px lime);
+  }
+}
+
+
+/* header section place image are animation  */
+
+.main-header-place {
+  height: 700px;
+  background-image: url('images/header.webp');
+  background-size: cover;
+}
+
+.main-header .header-title {
+  font-size: 42px;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+.main-header h3{
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 14px;
+}
+
+.animate-up-down {
+  animation: moveUpDown 3s ease-in-out infinite;
+}
+
+@keyframes moveUpDown {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+    /* Move up */
+  }
+
+  100% {
+    transform: translateY(0);
+    /* Return to original position */
+  }
+}
+
+.animate-up-down {
+  animation: moveUpDown 3s ease-in-out infinite;
+}
+
+.header-image img {
+  height: 600px;
+  width: 100%;
+}
+
+/* company section -1  */
+
+.company-place .company-heading h2{
+    font-size: 48px;
+    font-weight: 500;
+    margin: 0 0 20px;
+ }
+ .company-place .company-heading h2 span{
+    color: #38a300;
+ }
+
+ .header-img-place{
+  width: 400px;
+  position: relative;
+ }
+ .header-img-place img{
+  width: 100%;
+  height: 600px;
+ }

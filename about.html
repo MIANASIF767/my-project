@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="shortcut icon" href="images/1.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive/mobile-query.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+  </head>
+ 
+  <body class="bg-black text-white font-sans">
+    <header
+      class="bg-black px-3 py-2 shadow-md relative z-30 h-24"
+      style="background-image: url(images/header.webp)"
+    >
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <div class="text-2xl font-bold flex items-center space-x-2">
+          <img style="height: 80px" src="images/1.png" alt="Logo" class="h-8" />
+          <span class="text-white">FOREX TRADING</span>
+        </div>
+
+        <!-- Hamburger -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg
+              class="w-6 h-6 text-white"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex flex-row items-center space-x-8 text-white">
+          <!-- Company -->
+          <div class="relative group" style="font-weight: 600; font-size: 18px">
+            <a href="index.html" class="hover:text-green-400">Company</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="about.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — About Us
+                </li></a
+              >
+              <a href="document.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Documents
+                </li></a
+              >
+              <a href="roadmap.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Roadmap
+                </li></a
+              >
+              <a href="contact.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Contacts
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <!-- Investments -->
+          <div class="relative group">
+            <a href="#" class="hover:text-green-400">Investments</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="plan.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Plans
+                </li></a
+              >
+              <a href="work.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — How It Works
+                </li></a
+              >
+              <a href="start.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — How to Start
+                </li></a
+              >
+              <a href="t and c.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Terms and Conditions
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <!-- Partnership -->
+          <div class="relative group">
+            <a href="#" class="hover:text-green-400">Partnership</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="referral.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Referral System
+                </li></a
+              >
+              <a href="leader.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Leadership Program
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <a href="FAQ.html" class="hover:text-green-400">FAQ</a>
+          <button
+            class="bg-black-500 px-4 py-2 rounded hover:bg-green-600 border-green-400"
+          >
+            Login
+          </button>
+          <button class="bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+            Registration
+          </button>
+        </nav>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav
+        id="menu"
+        class="fixed top-0 left-0 w-64 h-full bg-black text-white transform -translate-x-full transition-transform duration-300 z-40 flex flex-col px-6 py-6 md:hidden overflow-y-auto space-y-4"
+      >
+        <!-- Company -->
+        <div>
+         <a href="index.html"> <button class="w-full text-left toggle-submenu font-bold">
+            Company
+          </button></a>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="about.html" class="hover:text-green-400">— About Us</a>
+            <a href="document.html" class="hover:text-green-400">— Documents</a>
+            <a href="roadmap.html" class="hover:text-green-400">— Roadmap</a>
+            <a href="contact.html" class="hover:text-green-400">— Contacts</a>
+          </div>
+        </div>
+
+        <!-- Investments -->
+        <div>
+          <button class="w-full text-left toggle-submenu font-bold">
+            Investments
+          </button>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="plan.html" class="hover:text-green-400">— Plans</a>
+            <a href="work.html" class="hover:text-green-400">— How It Works</a>
+            <a href="start.html" class="hover:text-green-400">— How to Start</a>
+            <a href="t and c.html" class="hover:text-green-400"
+              >— Terms and Conditions</a
+            >
+          </div>
+        </div>
+
+        <!-- Partnership -->
+        <div>
+          <button class="w-full text-left toggle-submenu font-bold">
+            Partnership
+          </button>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="referral.html" class="hover:text-green-400"
+              >— Referral System</a
+            >
+            <a href="leader.html" class="hover:text-green-400"
+              >— Leadership Program</a
+            >
+          </div>
+        </div>
+
+        <a href="FAQ.html" class="hover:text-green-400">FAQ</a>
+        <button
+          class="bg-black-500 px-4 py-2 rounded hover:bg-green-600 border-green-400"
+        >
+          Login
+        </button>
+        <button class="bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+          Registration
+        </button>
+      </nav>
+    </header>
+
+    <style>
+      @media screen and (min-width: 320px) and (max-width: 420px) {
+        .header-places-text {
+          flex-direction: column-reverse;
+        }
+        .header-img-place {
+          width: 250px;
+          position: relative;
+        }
+        .header-img-place img {
+          width: 100%;
+          height: 300px;
+        }
+      }
+      .about-section {
+        min-height: 100vh;
+        background-image: url("images/header.webp");
+        background-size: cover;
+        background-position: center;
+        padding: 2rem 1rem;
+      }
+    </style>
+    <!-- Hero Section -->
+    <section class="about-section">
+      <div class="container">
+        <div class="row header-places-text">
+          <!-- Text Content -->
+          <div class="col-lg-6 col-md-12 mb-4">
+            <h1 class="fw-bold fs-2 mb-3">About Us</h1>
+            <h2 class="fs-5 fw-semibold mb-3">
+              Beonbit, an innovative company specializing in cutting-edge
+              technologies, presents its unique product - Artificial
+              Intelligence combined with a team of professionals
+            </h2>
+            <p class="text-light mb-4 px-2">
+              This unique, revolutionary move combines computing power with
+              artificial intelligence, setting new standards in investing.
+              Beonbit's unique artificial intelligence algorithms allow us to
+              process data more efficiently and increase the profit of the
+              company and, accordingly, our clients.
+            </p>
+            <a href="#" class="btn btn-success fw-bold px-4 py-2">
+              Open Account
+            </a>
+          </div>
+
+          <!-- Image -->
+          <div class="col-lg-6 col-md-12 d-flex justify-content-center">
+            <div class="header-img-place">
+              <img
+                src="images/14.webp"
+                alt="3D Cube"
+                class="img-fluid animate-up-down cube-img"
+               
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section 1 -->
+
+    <section
+      class="bg-[#141414] text-white px-6 md:px-20 py-14 company-place mt-15"
+    >
+      <!-- Heading -->
+      <div class="row align-items-center company-heading">
+        <h2><span class="text-green-500">Forex</span> presents</h2>
+        <p class="text-lg font-medium leading-relaxed mb-6">
+          Forex is a company that actively uses advanced technologies in the
+          field of financial investments
+        </p>
+      </div>
+
+      <!-- Content Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <!-- Left Column: Video Thumbnail with Play Icon -->
+        <div
+          class="relative group w-full border border-green-600 rounded-md overflow-hidden p-2"
+        >
+          <a
+            href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="block w-full h-full"
+          >
+            <img
+              src="images/15.jpg"
+              alt="Video Thumbnail"
+              class="w-full h-auto object-cover rounded-md"
+            />
+            <!-- Play Icon Overlay -->
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="bg-green-600 p-3 rounded-md hover:bg-green-700 transition"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-10 w-10 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Right Column: Description -->
+        <div class="text-gray-300 space-y-6 text-sm md:text-base">
+          <p>
+            We specialize in big data analysis using our own artificial
+            intelligence, which allows us to predict market trends and optimize
+            our trading strategies. Our team consists of professional traders
+            and artificial intelligence specialists, which allows us to make
+            more accurate and faster decisions in the financial markets.
+          </p>
+          <p>
+            This gives us a competitive advantage in a dynamic and competitive
+            market environment.
+          </p>
+          <p>
+            Investing in Beonbit is an opportunity to get access to advanced
+            technologies and professional knowledge in the field of financial
+            investments. We strive to continuously develop and improve our
+            investment strategies to ensure maximum profitability for our
+            investors.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- section2 -->
+
+    <section class="bg-[#101010] text-white px-6 md:px-16 py-16">
+      <!-- Heading -->
+      <div class="mb-12">
+        <h2 class="text-3xl md:text-5xl font-semibold">
+          <span class="text-green-500">Forex</span> documents
+        </h2>
+      </div>
+
+      <!-- Main Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Left Column: 7/12 -->
+        <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Documents Incorporated -->
+          <div>
+            <h3 class="text-xl font-semibold mb-2">Documents incorporated</h3>
+            <div class="w-8 h-1 bg-green-500 mb-4"></div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              Retention of Rights. Beonbit and its licensors exclusively own all
+              right, title and interest in and to the Services, including all
+              related intellectual property rights.
+            </p>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              You acknowledge that the Services are protected by copyright,
+              trademark and other intellectual property laws.
+            </p>
+            <p class="text-gray-300 text-sm leading-relaxed">
+              You agree not to remove, alter or obscure any copyright,
+              trademark, service mark or other proprietary rights notices
+              included in or accompanying the Services.
+            </p>
+            <button
+              class="mt-6 bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-md text-sm font-semibold"
+            >
+              LEARN MORE
+            </button>
+          </div>
+
+          <!-- Terms and Conditions -->
+          <div>
+            <h3 class="text-xl font-semibold mb-2">Terms and Conditions</h3>
+            <div class="w-8 h-1 bg-green-500 mb-4"></div>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              This Document is a legal agreement between the user (hereinafter
+              'User', 'you' and ‘your’) and BEONBIT.
+            </p>
+            <p class="text-gray-300 text-sm leading-relaxed mb-4">
+              This Agreement sets forth the terms and conditions of your use of
+              the website located at Beonbit.com (the 'Site') and any Services
+              (defined below).
+            </p>
+            <p class="text-gray-300 text-sm leading-relaxed">
+              Please read this Agreement carefully before agreeing to use our
+              Services, as it governs your use of the Services.
+            </p>
+            <button
+              class="mt-6 bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-md text-sm font-semibold"
+            >
+              LEARN MORE
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: 5/12 -->
+        <div class="lg:col-span-5">
+          <img
+            src="images/14.webp"
+            alt="Documents Graphic"
+            class="w-full h-auto object-contain"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- section3 -->
+
+    <section class="bg-[#101010] text-white px-6 md:px-16 py-16">
+      <div class="max-w-5xl mx-auto">
+        <!-- Heading -->
+        <h2 class="text-3xl md:text-5xl font-semibold mb-6">
+          <span class="text-green-500">Our</span> benefits
+        </h2>
+
+        <!-- Paragraph -->
+        <p class="text-lg text-gray-300 leading-relaxed">
+          Beonbit will help you reach new heights in investing. We guarantee an
+          individual approach to each client, transparency in our work and
+          reliability in all financial transactions. Entrust your investments to
+          professionals and let yourself experience confidence in every step you
+          take on the financial market. With Beonbit, your success is close at
+          hand!
+        </p>
+      </div>
+    </section>
+
+    <!-- section3 cards -->
+
+    <section class="bg-[#101010] text-white px-6 md:px-16 py-16">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div
+            class="bg-[#1a1a1a] rounded-lg p-6 border border-gray-700 hover:border-green-500 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div class="mb-4">
+                <img
+                  src="images/icons/legality.svg"
+                  alt="Legality"
+                  class="h-10"
+                />
+              </div>
+              <h3 class="text-xl font-semibold mb-2">Legality</h3>
+              <p class="text-sm text-gray-300 leading-relaxed mb-6">
+                Beonbit is a global investment company that ensures the utmost
+                protection and confidentiality. All operations are regulated by
+                Australian financial authorities, guaranteeing transparency.
+                Clients can trust their investments will not be disclosed,
+                securing a strong future in finance with integrity and trust at
+                the core.
+              </p>
+            </div>
+            <button
+              class="bg-lime-600 hover:bg-lime-700 text-white font-semibold py-2 rounded transition duration-300"
+            >
+              START WITH BEON
+            </button>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-[#1a1a1a] rounded-lg p-6 border border-gray-700 hover:border-green-500 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div class="mb-4">
+                <img
+                  src="images/icons/blockchain.svg"
+                  alt="Blockchain"
+                  class="h-10"
+                />
+              </div>
+              <h3 class="text-xl font-semibold mb-2">Blockchain trading</h3>
+              <p class="text-sm text-gray-300 leading-relaxed mb-6">
+                Beonbit operates across leading platforms like Binance and
+                Coinbase. By integrating AI and innovative solutions, we ensure
+                secure, efficient transactions. Our team monitors the market
+                constantly to help clients navigate volatility and maximize
+                profits through blockchain-backed investments.
+              </p>
+            </div>
+            <button
+              class="bg-lime-600 hover:bg-lime-700 text-white font-semibold py-2 rounded transition duration-300"
+            >
+              START WITH BEON
+            </button>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-[#1a1a1a] rounded-lg p-6 border border-gray-700 hover:border-green-500 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div class="mb-4">
+                <img
+                  src="images/icons/security.svg"
+                  alt="Security"
+                  class="h-10"
+                />
+              </div>
+              <h3 class="text-xl font-semibold mb-2">Security</h3>
+              <p class="text-sm text-gray-300 leading-relaxed mb-6">
+                With multi-layer encryption and strict oversight, Beonbit
+                ensures your data and funds are protected. All activities are
+                regulated by trusted institutions and follow rigorous industry
+                standards. Our infrastructure ensures consistent monitoring and
+                risk mitigation for client peace of mind.
+              </p>
+            </div>
+            <button
+              class="bg-lime-600 hover:bg-lime-700 text-white font-semibold py-2 rounded transition duration-300"
+            >
+              START WITH BEON
+            </button>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-[#1a1a1a] rounded-lg p-6 border border-gray-700 hover:border-green-500 transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div class="mb-4">
+                <img src="/icons/profit.svg" alt="Profitability" class="h-10" />
+              </div>
+              <h3 class="text-xl font-semibold mb-2">Profitability</h3>
+              <p class="text-sm text-gray-300 leading-relaxed mb-6">
+                Our AI-driven strategies and experienced analysts provide
+                cutting-edge investment predictions. We consistently adapt to
+                market shifts and identify profitable opportunities. Clients
+                benefit from competitive returns, strategic insights, and a
+                commitment to growth and innovation in trading.
+              </p>
+            </div>
+            <button
+              class="bg-lime-600 hover:bg-lime-700 text-white font-semibold py-2 rounded transition duration-300"
+            >
+              START WITH BEON
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section4 -->
+
+    <section class="bg-[#1a1a1a] text-white py-16 px-8">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-4xl font-light">
+          <span class="text-green-600 font-semibold">Media</span> channel
+        </h2>
+        <p class="mt-6 text-lg leading-relaxed">
+          We strive to be leaders in corporate communications by presenting
+          success stories, news and the latest trends in the business world. Our
+          goal is to share valuable knowledge and inspire people to reach new
+          heights in their business. Subscribe to our media channel to stay up
+          to date with all Beonbit news and events.
+        </p>
+      </div>
+    </section>
+
+    <!-- section 4 content -->
+
+    <section class="bg-[#1a1a1a] text-white py-6 px-4">
+      <div class="container-fluid">
+        <div
+          class="max-w-6xl mx-auto bg-[#222222] rounded-xl overflow-hidden shadow-md"
+        >
+          <img
+            src="images/10.webp"
+            alt="Beonbit Banner"
+            class="w-full object-cover h-48 md:h-64"
+          />
+          <div class="p-6 flex items-start space-x-4">
+            <div class="text-green-500 text-3xl">🟢</div>
+            <!-- Replace with actual icon if available -->
+            <div>
+              <h3 class="text-xl font-bold">
+                Beonbit official investing company
+              </h3>
+              <p class="text-gray-400 mt-1">
+                Subscribe to our channel with announce new product and
+                promotions
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+
+    <footer class="bg-[#1a1a1a] text-white pt-10 px-4 md:px-12">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-10 pb-10 border-b border-gray-700"
+      >
+        <!-- Logo & Description -->
+        <div class="md:col-span-2">
+          <div class="flex items-center space-x-3 mb-4">
+            <img src="images/1.png" alt="Beonbit Logo" class="h-10" />FOREX
+            TRADING
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            International cryptocurrency company Beonbit is keeping up with the
+            times by combining elements of human professionalism and
+            unmistakable artificial intelligence.
+          </p>
+
+          <!-- App Download Buttons -->
+          <div class="flex flex-wrap gap-3">
+            <img src="images/12.svg" alt="App Store" class="h-10" />
+            <img src="images/11.svg" alt="Google Play" class="h-10" />
+            <img src="images/13.svg" alt="APK Download" class="h-10" />
+          </div>
+        </div>
+
+        <!-- Links with hover -->
+        <div>
+          <h4 class="font-bold text-sm mb-4">COMPANY</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li>
+              <a href="#" class="hover:text-green-500 transition">— About us</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition"
+                >— Documents</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition">— Roadmap</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition">— Contacts</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition">— FAQ</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm mb-4">INVESTMENTS</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li>
+              <a href="#" class="hover:text-green-500 transition">— Plans</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition"
+                >— How it works</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition"
+                >— How to start</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition"
+                >— Terms and Conditions</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition"
+                >— BeonBit Trade</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-sm mb-4">PARTNERSHIP</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li>
+              <a href="#" class="hover:text-green-500 transition"
+                >— Referral system</a
+              >
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition"
+                >— Leadership program</a
+              >
+            </li>
+          </ul>
+
+          <h4 class="font-bold text-sm mt-6 mb-4">BLOG</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li>
+              <a href="#" class="hover:text-green-500 transition">— News</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-green-500 transition">— Media</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Row -->
+      <div class="text-center text-gray-500 text-xs py-4">
+        © 2025 Beonbit PTY. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuBtn = document.getElementById("menu-btn");
+        const menu = document.getElementById("menu");
+
+        // Toggle mobile menu
+        menuBtn.addEventListener("click", () => {
+          menu.classList.toggle("-translate-x-full");
+          menu.classList.toggle("translate-x-0");
+        });
+
+        // Toggle submenus
+        document.querySelectorAll(".toggle-submenu").forEach((button) => {
+          button.addEventListener("click", () => {
+            const submenu = button.nextElementSibling;
+            submenu.classList.toggle("hidden");
+          });
+        });
+      });
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+      integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

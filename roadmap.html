@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Road Map</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="shortcut icon" href="images/1.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.12.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body class="bg-black text-white font-sans">
+  <header
+      class="bg-black px-3 py-2 shadow-md relative z-30 h-24"
+      style="background-image: url(images/header.webp)"
+    >
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <div class="text-2xl font-bold flex items-center space-x-2">
+          <img style="height: 80px" src="images/1.png" alt="Logo" class="h-8" />
+          <span class="text-white">FOREX TRADING</span>
+        </div>
+
+        <!-- Hamburger -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg
+              class="w-6 h-6 text-white"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex flex-row items-center space-x-8 text-white">
+          <!-- Company -->
+          <div class="relative group" style="font-weight: 600; font-size: 18px">
+            <a href="index.html" class="hover:text-green-400">Company</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="about.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — About Us
+                </li></a
+              >
+              <a href="document.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Documents
+                </li></a
+              >
+              <a href="roadmap.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Roadmap
+                </li></a
+              >
+              <a href="contact.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Contacts
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <!-- Investments -->
+          <div class="relative group">
+            <a href="#" class="hover:text-green-400">Investments</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="plan.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Plans
+                </li></a
+              >
+              <a href="work.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — How It Works
+                </li></a
+              >
+              <a href="start.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — How to Start
+                </li></a
+              >
+              <a href="t and c.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Terms and Conditions
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <!-- Partnership -->
+          <div class="relative group">
+            <a href="#" class="hover:text-green-400">Partnership</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="referral.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Referral System
+                </li></a
+              >
+              <a href="leader.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Leadership Program
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <a href="FAQ.html" class="hover:text-green-400">FAQ</a>
+          <button
+            class="bg-black-500 px-4 py-2 rounded hover:bg-green-600 border-green-400"
+          >
+            Login
+          </button>
+          <button class="bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+            Registration
+          </button>
+        </nav>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav
+        id="menu"
+        class="fixed top-0 left-0 w-64 h-full bg-black text-white transform -translate-x-full transition-transform duration-300 z-40 flex flex-col px-6 py-6 md:hidden overflow-y-auto space-y-4"
+      >
+        <!-- Company -->
+        <div>
+         <a href="index.html"> <button class="w-full text-left toggle-submenu font-bold">
+            Company
+          </button></a>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="about.html" class="hover:text-green-400">— About Us</a>
+            <a href="document.html" class="hover:text-green-400">— Documents</a>
+            <a href="roadmap.html" class="hover:text-green-400">— Roadmap</a>
+            <a href="contact.html" class="hover:text-green-400">— Contacts</a>
+          </div>
+        </div>
+
+        <!-- Investments -->
+        <div>
+          <button class="w-full text-left toggle-submenu font-bold">
+            Investments
+          </button>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="plan.html" class="hover:text-green-400">— Plans</a>
+            <a href="work.html" class="hover:text-green-400">— How It Works</a>
+            <a href="start.html" class="hover:text-green-400">— How to Start</a>
+            <a href="t and c.html" class="hover:text-green-400"
+              >— Terms and Conditions</a
+            >
+          </div>
+        </div>
+
+        <!-- Partnership -->
+        <div>
+          <button class="w-full text-left toggle-submenu font-bold">
+            Partnership
+          </button>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="referral.html" class="hover:text-green-400"
+              >— Referral System</a
+            >
+            <a href="leader.html" class="hover:text-green-400"
+              >— Leadership Program</a
+            >
+          </div>
+        </div>
+
+        <a href="FAQ.html" class="hover:text-green-400">FAQ</a>
+        <button
+          class="bg-black-500 px-4 py-2 rounded hover:bg-green-600 border-green-400"
+        >
+          Login
+        </button>
+        <button class="bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+          Registration
+        </button>
+      </nav>
+    </header>
+
+     <style>
+      @media screen and (min-width: 320px) and (max-width: 420px) {
+        .header-places-text {
+          flex-direction: column-reverse;
+        }
+        .header-img-place {
+          width: 250px;
+          position: relative;
+        }
+        .header-img-place img {
+          width: 100%;
+          height: 300px;
+        }
+      }
+      .about-section {
+        min-height: 100vh;
+        background-image: url("images/header.webp");
+        background-size: cover;
+        background-position: center;
+        padding: 2rem 1rem;
+      }
+      .header-img-place {
+        width: 400px;
+        position: relative;
+      }
+      .header-img-place img {
+        width: 100%;
+        height: 400px;
+      }
+    </style>
+
+
+  <!-- Hero Section -->
+  <section class="about-section">
+      <div class="container">
+        <div class="row header-places-text">
+          <!-- Text Content -->
+          <div class="col-lg-6 col-md-12 mt-10">
+            <h1 class="fw-bold fs-2 mb-3">Road Map</h1>
+            <h2 class="fs-5 fw-semibold mb-3">
+               Guiding Your Success: Your Roadmap to the World of Financial Art.
+            </h2>
+            <p class="text-light mb-4 px-2">
+              Forex presents a number of successful projects that are a kind of roadmap for the application of artificial intelligence in finance. These projects cover automation of trading on financial markets, currency forecasting and investment analysis. Their implementation confirms the effectiveness and applicability of Beonbit's technology
+            </p>
+            <a href="#" class="btn btn-success fw-bold px-4 py-2">
+              Open Account
+            </a>
+          </div>
+
+          <!-- Image -->
+          <div class="col-lg-6 col-md-12 d-flex justify-content-center">
+            <div class="header-img-place">
+              <img
+                src="images/18.webp"
+                alt="3D Cube"
+                class="img-fluid animate-up-down cube-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+<main>
+
+<!-- section 1 -->
+
+<section class="bg-[#121212] text-white py-16 text-center mt-6">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold">
+      <span class="text-lime-500">Everything is ahead</span> this is how your<br />
+      <span class="text-white">path will flow</span>
+    </h2>
+    <p class="text-lg sm:text-xl text-gray-300 mt-6 leading-relaxed">
+      Your path will open before you with limitless possibilities, promising inspiration,<br />
+      growth and achievement of goals
+    </p>
+  </div>
+</section>
+
+
+
+
+<!-- roadmap 1 -->
+
+<section class="relative bg-[#0f0f0f] py-20 px-4 overflow-hidden" style="background-image: url(images/14.webp);">
+  <!-- Vertical and horizontal lines -->
+  <div class="absolute left-6 sm:left-[10%] top-0 h-full border-l-2 border-green-500 z-0"></div>
+  <div class="absolute left-6 sm:left-[10%] top-0 w-[60%] sm:w-[45%] border-t-2 border-green-500 z-0"></div>
+
+  <!-- Year Label -->
+  <div class="absolute top-[100px] left-2 sm:left-[2%] text-green-500 text-2xl sm:text-3xl font-bold rotate-0 sm:-rotate-90 origin-left sm:origin-top-left">
+    2023
+  </div>
+
+  <!-- Roadmap Cards -->
+  <div class="relative z-10 ml-8 sm:ml-[10%] mt-28 flex flex-wrap gap-6 justify-center sm:justify-start items-start">
+    <!-- Card Template -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i style="height: 150px;" class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        We started developing<br />our own software product
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+        The beginning of the movement towards technological independence through the creation of our own algorithmic software solutions
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Strengthening the<br />analytical direction
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+        To improve the efficiency of processes, the formation of a new group of analysts in the field of finance and trade has begun
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Formation of trading<br />strategy
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+        Initial formation of a trading strategy based on the first experience of working with cryptocurrency funds
+      </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Company registration
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+        Company registration in Brisbane, Australia. We strive to increase trade volumes, attract investors and conclude investment contracts.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- roadmap2 -->
+
+<section class="relative bg-[#0f0f0f] py-20 px-4 overflow-hidden">
+  <!-- Vertical and horizontal lines -->
+  <div class="absolute left-6 sm:left-[10%] top-0 h-full border-l-2 border-green-500 z-0"></div>
+  <!-- <div class="absolute left-6 sm:left-[10%] top-0 w-[60%] sm:w-[45%] border-t-2 border-green-500 z-0"></div> -->
+
+  <!-- Year Label -->
+  <div class="absolute top-[100px] left-2 sm:left-[2%] text-green-500 text-2xl sm:text-3xl font-bold rotate-0 sm:-rotate-90 origin-left sm:origin-top-left">
+    2024
+  </div>
+
+  <!-- Roadmap Cards -->
+  <div class="relative z-10 ml-8 sm:ml-[10%] mt-28 flex flex-wrap gap-6 justify-center sm:justify-start items-start">
+    <!-- Card Template -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i style="height: 150px;" class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        We started developing<br />our own software product
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+        The beginning of the movement towards technological independence through the creation of our own algorithmic software solutions
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Customer Expansion
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+In connection with the achievement of the first results in the field of online investing, it is planned to increase the number of clients      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Developing of New<br />Trading Solution
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+Creating algorithms to safely and quickly discover the most profitable trades and trends on the exchange that meet our business goals      </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Cryptostaking services <br>development
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+<p>This service will allow clients to place their cryptocurrencies in a staking, thereby providing additional investment opportunities and increasing revenue streams.      </p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- roadmap3 -->
+
+
+<section class="relative bg-[#0f0f0f] py-20 px-4 overflow-hidden"style="background-image: url(images/14.webp);">
+  <!-- Vertical and horizontal lines -->
+  <div class="absolute left-6 sm:left-[10%] top-0 h-full border-l-2 border-green-500 z-0"></div>
+  <!-- <div class="absolute left-6 sm:left-[10%] top-0 w-[60%] sm:w-[45%] border-t-2 border-green-500 z-0"></div> -->
+
+  <!-- Year Label -->
+  <div class="absolute top-[100px] left-2 sm:left-[2%] text-green-500 text-2xl sm:text-3xl font-bold rotate-0 sm:-rotate-90 origin-left sm:origin-top-left">
+    2025
+  </div>
+
+  <!-- Roadmap Cards -->
+  <div class="relative z-10 ml-8 sm:ml-[10%] mt-28 flex flex-wrap gap-6 justify-center sm:justify-start items-start">
+    <!-- Card Template -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i style="height: 150px;" class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+         Expand the range of <br> products and services
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+          Expanding cryptocurrency offerings such as stablecoins and privacy coins      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Global Development
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+        Development and implementation of a new platform for exchange and trading among market participants
+      </p>
+      </div>
+
+    <!-- Card 3 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Infrastructure scaling
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+          Development of a system to ensure stable operation as the number of users and trading volumes increases
+        </p>
+      </div>
+
+    <!-- Card 4 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Research and development <br> of new products
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+<p> 
+Conducting research and developing new products and services that can meet user needs and improve the competitiveness of the platform  
+</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- roadmap4 -->
+
+<section class="relative bg-[#0f0f0f] py-20 px-4 overflow-hidden">
+  <!-- Vertical and horizontal lines -->
+  <div class="absolute left-6 sm:left-[10%] top-0 h-full border-l-2 border-green-500 z-0"></div>
+  <!-- <div class="absolute left-6 sm:left-[10%] top-0 w-[60%] sm:w-[45%] border-t-2 border-green-500 z-0"></div> -->
+
+  <!-- Year Label -->
+  <div class="absolute top-[100px] left-2 sm:left-[2%] text-green-500 text-2xl sm:text-3xl font-bold rotate-0 sm:-rotate-90 origin-left sm:origin-top-left">
+    2026
+  </div>
+
+  <!-- Roadmap Cards -->
+  <div class="relative z-10 ml-8 sm:ml-[10%] mt-28 flex flex-wrap gap-6 justify-center sm:justify-start items-start">
+    <!-- Card Template -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i style="height: 150px;" class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+         Implementation of a new <br> quantum processor into the <br> company's work
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+      The company will focus on implementing quantum computing to improve the speed of operations and the efficiency of trading processes. The main focus will be on automating complex algorithmic trading strategies using quantum technologies, which will optimize decision-making and minimize risks. In addition, significant improvements in the speed of transaction processing and analytical data are planned, which will ensure a more accurate and prompt response to market changes.    
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Further development of <br> quantum technologies
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+        Research and integration of new trading solutions, including advanced technologies and algorithms. An important area will be training employees and traders to work with quantum computing, which will improve the efficiency of analysis and making trading decisions. In addition, a large-scale expansion of artificial intelligence infrastructure in trading processes is planned, which will enhance automation, data processing speed and accuracy of forecasting market trends.
+      </p>
+      </div>
+
+    <!-- Card 3 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Global expansion and innovation
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+          The stage of active implementation of new technologies and expansion of the company's presence in international markets. Interaction with partners and investors will be strengthened, additional analytical tools using quantum computing and AI will be launched. It is also planned to develop new trading solutions aimed at increasing the accuracy of forecasting and reducing operational risks. The result of the year will be strengthening the company's competitive position and increasing the efficiency of its trading ecosystem.
+        </p>
+      </div>
+
+    <!-- Card 4 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Optimization and scaling <br> of technological solutions
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+<p> 
+The company will focus on optimizing the implemented technologies and scaling the infrastructure. Work will be carried out to improve quantum computing algorithms and adapt them to changing market conditions. The level of automation of trading processes will increase, and the integration of artificial intelligence into market data analysis will expand. An important task will be testing and refining innovative strategies to increase the profitability and sustainability of trading operations.
+</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- roadmap5 -->
+
+
+<section class="relative bg-[#0f0f0f] py-20 px-4 overflow-hidden"style="background-image: url(images/14.webp);">
+  <!-- Vertical and horizontal lines -->
+  <div class="absolute left-6 sm:left-[10%] top-0 h-full border-l-2 border-green-500 z-0"></div>
+  <!-- <div class="absolute left-6 sm:left-[10%] top-0 w-[60%] sm:w-[45%] border-t-2 border-green-500 z-0"></div> -->
+
+  <!-- Year Label -->
+  <div class="absolute top-[100px] left-2 sm:left-[2%] text-green-500 text-2xl sm:text-3xl font-bold rotate-0 sm:-rotate-90 origin-left sm:origin-top-left">
+    2027
+  </div>
+
+  <!-- Roadmap Cards -->
+  <div class="relative z-10 ml-8 sm:ml-[10%] mt-28 flex flex-wrap gap-6 justify-center sm:justify-start items-start">
+    <!-- Card Template -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i style="height: 150px;" class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+         Launch and optimization of the trading platform
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+          The beginning of the year will be dedicated to the full launch and optimization of its own trading platform, integrated with advanced artificial intelligence algorithms and quantum computing. Stability of operation will be ensured, security will be increased, and user functionality will be improved. Active testing of new tools for automated trading and risk management will also begin. During this period, the company will focus on attracting users and adapting the platform to the requirements of global markets.
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Implementation of token in computing power
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+         The key direction will be the integration of the token into the computing power system. This will allow the token to be used as a means of accessing cloud quantum computing and analytical services, which will significantly increase its value and functionality. In parallel, the company will develop the token ecosystem, expanding its use in trading, investments and payment for services within the platform.
+      </p>
+      </div>
+
+    <!-- Card 3 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+       Scaling and entering new markets
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+          It is planned to enter new markets, as well as actively attract institutional investors and strategic partners. A program will be launched to integrate the platform with leading financial and cryptocurrency services, which will increase the liquidity of the token and its demand among traders. Work will also continue to improve trading algorithms and analyze big data.
+        </p>
+      </div>
+
+    <!-- Card 4 -->
+    <div class="relative bg-[#131313] text-white rounded-xl p-6 w-full sm:w-[calc(50%-1rem)] lg:w-[22%] shadow-lg">
+      <div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-green-600 rounded-lg p-3">
+        <!-- <img src="/path/to/icon.png" alt="Icon" class="w-6 h-6" /> -->
+         <i class="bi bi-globe-central-south-asia"></i>
+      </div>
+      <h3 class="mt-8 font-bold text-base sm:text-lg leading-snug">
+        Optimization of computing power and new innovative solutions
+      </h3>
+      <p class="text-sm mt-2 text-gray-300 leading-relaxed">
+<p> 
+Optimization of computing power using the token for distributed computing and support for highly efficient trading algorithms. A new risk management system based on machine learning will be developed, which will improve market predictability and increase the profitability of operations. In addition, the company will continue to integrate innovative solutions aimed at increasing the speed and reliability of all trading processes, which will strengthen its position as a technological leader in the industry.
+</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+  <!-- footer -->
+
+   <footer class="bg-[#1a1a1a] text-white pt-10 px-4 md:px-12">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-10 pb-10 border-b border-gray-700">
+      
+      <!-- Logo & Description -->
+      <div class="md:col-span-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <img src="images/1.png" alt="Beonbit Logo" class="h-10" />FOREX TRADING
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+          International cryptocurrency company Beonbit is keeping up with the times by combining elements of human professionalism and unmistakable artificial intelligence.
+        </p>
+  
+        <!-- App Download Buttons -->
+        <div class="flex flex-wrap gap-3">
+          <img src="images/12.svg" alt="App Store" class="h-10" />
+          <img src="images/11.svg" alt="Google Play" class="h-10" />
+          <img src="images/13.svg" alt="APK Download" class="h-10" />
+        </div>
+      </div>
+  
+      <!-- Links with hover -->
+      <div>
+        <h4 class="font-bold text-sm mb-4">COMPANY</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— About us</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Documents</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Roadmap</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Contacts</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— FAQ</a></li>
+        </ul>
+      </div>
+  
+      <div>
+        <h4 class="font-bold text-sm mb-4">INVESTMENTS</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— Plans</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— How it works</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— How to start</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Terms and Conditions</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— BeonBit Trade</a></li>
+        </ul>
+      </div>
+  
+      <div>
+        <h4 class="font-bold text-sm mb-4">PARTNERSHIP</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— Referral system</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Leadership program</a></li>
+        </ul>
+  
+        <h4 class="font-bold text-sm mt-6 mb-4">BLOG</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— News</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Media</a></li>
+        </ul>
+      </div>
+    </div>
+  
+    <!-- Bottom Row -->
+    <div class="text-center text-gray-500 text-xs py-4">
+      © 2025 Beonbit PTY. All rights reserved.
+    </div>
+  </footer>
+
+
+  <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuBtn = document.getElementById("menu-btn");
+        const menu = document.getElementById("menu");
+
+        // Toggle mobile menu
+        menuBtn.addEventListener("click", () => {
+          menu.classList.toggle("-translate-x-full");
+          menu.classList.toggle("translate-x-0");
+        });
+
+        // Toggle submenus
+        document.querySelectorAll(".toggle-submenu").forEach((button) => {
+          button.addEventListener("click", () => {
+            const submenu = button.nextElementSibling;
+            submenu.classList.toggle("hidden");
+          });
+        });
+      });
+    </script>
+<script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+      integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+      crossorigin="anonymous"
+    ></script>
+
+
+
+
+</body>
+</html>
+    

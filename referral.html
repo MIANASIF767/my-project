@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Referral System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="shortcut icon" href="images/1.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+     <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.12.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body class="bg-black text-white font-sans">
+   <header
+      class="bg-black px-3 py-2 shadow-md relative z-30 h-24"
+      style="background-image: url(images/header.webp)"
+    >
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <div class="text-2xl font-bold flex items-center space-x-2">
+          <img style="height: 80px" src="images/1.png" alt="Logo" class="h-8" />
+          <span class="text-white">FOREX TRADING</span>
+        </div>
+
+        <!-- Hamburger -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg
+              class="w-6 h-6 text-white"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex flex-row items-center space-x-8 text-white">
+          <!-- Company -->
+          <div class="relative group" style="font-weight: 600; font-size: 18px">
+            <a href="index.html" class="hover:text-green-400">Company</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="about.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — About Us
+                </li></a
+              >
+              <a href="document.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Documents
+                </li></a
+              >
+              <a href="roadmap.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Roadmap
+                </li></a
+              >
+              <a href="contact.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Contacts
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <!-- Investments -->
+          <div class="relative group">
+            <a href="#" class="hover:text-green-400">Investments</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="plan.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Plans
+                </li></a
+              >
+              <a href="work.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — How It Works
+                </li></a
+              >
+              <a href="start.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — How to Start
+                </li></a
+              >
+              <a href="t and c.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Terms and Conditions
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <!-- Partnership -->
+          <div class="relative group">
+            <a href="#" class="hover:text-green-400">Partnership</a>
+            <ul
+              style="width: 200px"
+              class="absolute hidden group-hover:block bg-gray-900 text-white rounded shadow-lg border border-lime-500 mt-2 z-10"
+            >
+              <a href="referral.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Referral System
+                </li></a
+              >
+              <a href="leader.html"
+                ><li class="px-4 py-2 hover:bg-green-600 font-bold">
+                  — Leadership Program
+                </li></a
+              >
+            </ul>
+          </div>
+
+          <a href="FAQ.html" class="hover:text-green-400">FAQ</a>
+          <button
+            class="bg-black-500 px-4 py-2 rounded hover:bg-green-600 border-green-400"
+          >
+            Login
+          </button>
+          <button class="bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+            Registration
+          </button>
+        </nav>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav
+        id="menu"
+        class="fixed top-0 left-0 w-64 h-full bg-black text-white transform -translate-x-full transition-transform duration-300 z-40 flex flex-col px-6 py-6 md:hidden overflow-y-auto space-y-4"
+      >
+        <!-- Company -->
+        <div>
+          <a href="index.html"><button class="w-full text-left toggle-submenu font-bold">
+            Company
+          </button></a>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="about.html" class="hover:text-green-400">— About Us</a>
+            <a href="document.html" class="hover:text-green-400">— Documents</a>
+            <a href="roadmap.html" class="hover:text-green-400">— Roadmap</a>
+            <a href="contact.html" class="hover:text-green-400">— Contacts</a>
+          </div>
+        </div>
+
+        <!-- Investments -->
+        <div>
+          <button class="w-full text-left toggle-submenu font-bold">
+            Investments
+          </button>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="plan.html" class="hover:text-green-400">— Plans</a>
+            <a href="work.html" class="hover:text-green-400">— How It Works</a>
+            <a href="start.html" class="hover:text-green-400">— How to Start</a>
+            <a href="t and c.html" class="hover:text-green-400"
+              >— Terms and Conditions</a
+            >
+          </div>
+        </div>
+
+        <!-- Partnership -->
+        <div>
+          <button class="w-full text-left toggle-submenu font-bold">
+            Partnership
+          </button>
+          <div class="submenu hidden ml-4 flex flex-col space-y-1">
+            <a href="referral.html" class="hover:text-green-400"
+              >— Referral System</a
+            >
+            <a href="leader.html" class="hover:text-green-400"
+              >— Leadership Program</a
+            >
+          </div>
+        </div>
+
+        <a href="FAQ.html" class="hover:text-green-400">FAQ</a>
+        <button
+          class="bg-black-500 px-4 py-2 rounded hover:bg-green-600 border-green-400"
+        >
+          Login
+        </button>
+        <button class="bg-green-500 px-4 py-2 rounded hover:bg-green-600">
+          Registration
+        </button>
+      </nav>
+    </header>
+
+     <style>
+      @media screen and (min-width: 320px) and (max-width: 420px) {
+        .header-places-text {
+          flex-direction: column-reverse;
+        }
+        .header-img-place {
+          width: 250px;
+          position: relative;
+        }
+        .header-img-place img {
+          width: 100%;
+          height: 300px;
+        }
+      }
+      .about-section {
+        min-height: 100vh;
+        background-image: url("images/header.webp");
+        background-size: cover;
+        background-position: center;
+        padding: 2rem 1rem;
+      }
+      .header-img-place {
+        width: 400px;
+        position: relative;
+      }
+      .header-img-place img {
+        width: 100%;
+        height: 400px;
+      }
+    </style>
+
+  <!-- Hero Section -->
+ <section class="about-section">
+      <div class="container">
+        <div class="row header-places-text">
+          <!-- Text Content -->
+          <div class="col-lg-6 col-md-12 mt-10">
+            <h1 class="fw-bold fs-2 mb-3">Referral System</h1>
+            <h2 class="fs-5 fw-semibold mb-3">
+              Unlimited money making opportunities are equal growth
+              opportunities for every executive
+            </h2>
+            <p class="text-light mb-4 px-2">
+              Take advantage of the unique opportunities of the affiliate
+              program, create your own career, earn money and grow your capital!
+            </p>
+            <a href="#" class="btn btn-success fw-bold px-4 py-2">
+              Open Account
+            </a>
+          </div>
+
+          <!-- Image -->
+          <div class="col-lg-6 col-md-12 d-flex justify-content-center">
+            <div class="header-img-place">
+              <img
+                src="images/34.webp"
+                alt="3D Cube"
+                class="img-fluid animate-up-down cube-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- section 1 -->
+
+
+
+
+
+
+
+
+
+<section class="bg-[#1b1b1b] text-white py-10 px-4">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold">
+        <span class="text-green-500">Forex</span> Referral System
+      </h2>
+      <p class="mt-4 text-lg text-white font-medium leading-relaxed">
+        The Forex affiliate program provides an opportunity for all company participants to increase their income by attracting new investors to the Beonbit platform
+      </p>
+    </div>
+  </section>
+
+  <!-- section3 cards -->
+
+  <section class="bg-[#1b1b1b] text-white py-12 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="group border border-green-500 rounded-md p-6 transition duration-300 hover:shadow-xl hover:border-green-400 relative">
+          <h3 class="text-xl font-semibold mb-2">Open account</h3>
+          <p class="text-sm mb-4">Become a client of Beonbit. To do this, you need to register and you will get many options to improve and earn daily income.</p>
+          <img src="images/6.webp" alt="Open account" class="mx-auto mb-4">
+          <a href="#" class="flex items-center gap-2 text-green-500 font-bold text-sm mt-4">
+            <div class="bg-green-500 text-black p-1 rounded-full">
+              ➔
+            </div>
+            OPEN ACCOUNT
+          </a>
+          <!-- Step -->
+          <div class="absolute bottom-[-40px] left-1/2 transform -translate-x-1/2 w-full px-2">
+            <div class="h-0.5 bg-green-500 group-hover:bg-green-400"></div>
+            <p class="text-green-500 text-center mt-2 text-sm group-hover:text-green-400">STEP 01</p>
+          </div>
+        </div>
+  
+        <!-- Card 2 -->
+        <div class="group border border-gray-600 rounded-md p-6 transition duration-300 hover:shadow-xl hover:border-green-400 relative">
+          <h3 class="text-xl font-semibold mb-2">Investing</h3>
+          <p class="text-sm mb-4">Choose a deposit plan that will bring you a daily income. The company provides a variety of plans to suit everyone.</p>
+          <img src="images/7.webp" alt="Investing" class="mx-auto mb-4">
+          <a href="#" class="flex items-center gap-2 text-white font-bold text-sm mt-4 group-hover:text-green-400">
+            <div class="bg-white text-black p-1 rounded-full group-hover:text-green-400">
+              ➔
+            </div>
+            TARIFFS
+          </a>
+          <div class="absolute bottom-[-40px] left-1/2 transform -translate-x-1/2 w-full px-2">
+            <div class="h-0.5 bg-gray-600 group-hover:bg-green-400"></div>
+            <p class="text-gray-400 text-center mt-2 text-sm group-hover:text-green-400">STEP 02</p>
+          </div>
+        </div>
+  
+        <!-- Card 3 -->
+        <div class="group border border-gray-600 rounded-md p-6 transition duration-300 hover:shadow-xl hover:border-green-400 relative">
+          <h3 class="text-xl font-semibold mb-2">Referral program</h3>
+          <p class="text-sm mb-4">Build a community inside Beonbit and earn an ever-growing daily income.</p>
+          <img src="images/8.webp" alt="Referral" class="mx-auto mb-4">
+          <a href="#" class="flex items-center gap-2 text-white font-bold text-sm mt-4 group-hover:text-green-400">
+            <div class="bg-white text-black p-1 rounded-full">
+              ➔
+            </div>
+            SHARE WITH FRIENDS
+          </a>
+          <div class="absolute bottom-[-40px] left-1/2 transform -translate-x-1/2 w-full px-2">
+            <div class="h-0.5 bg-gray-600 group-hover:bg-green-400"></div>
+            <p class="text-gray-400 text-center mt-2 text-sm group-hover:text-green-400">STEP 03</p>
+          </div>
+        </div>
+  
+        <!-- Card 4 -->
+        <div class="group border border-gray-600 rounded-md p-6 transition duration-300 hover:shadow-xl hover:border-green-400 relative">
+          <h3 class="text-xl font-semibold mb-2">Leader program</h3>
+          <p class="text-sm mb-4">Beonbit provides a specially designed leadership program. Being a community leader gives you benefits and financial growth.</p>
+          <img src="images/9.webp" alt="Leader program" class="mx-auto mb-4">
+          <a href="#" class="flex items-center gap-2 text-white font-bold text-sm mt-4 group-hover:text-green-400">
+            <div class="bg-white text-black p-1 rounded-full">
+              ➔
+            </div>
+            JOIN THE PROGRAM
+          </a>
+          <div class="absolute bottom-[-40px] left-1/2 transform -translate-x-1/2 w-full px-2">
+            <div class="h-0.5 bg-gray-600 group-hover:bg-green-400"></div>
+            <p class="text-gray-400 text-center mt-2 text-sm group-hover:text-green-400">STEP 04</p>
+          </div>
+        </div>
+  
+      </div>
+  
+      <!-- Centered Button -->
+      <div class="flex justify-center mt-20">
+        <a href="#" class="bg-green-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-green-600 transition">
+          START WITH Forex
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- section 2 -->
+     
+<style>
+    .custom-cell { height: 48px; } /* Cell height */
+    .hover-highlight:hover { background-color: rgb(66,164,23)}
+    .highlight { background-color: rgba(0, 255, 0, 0.3); }
+  </style>
+
+
+
+
+
+    <div class="p-16">
+  <h1 class="text-4xl font-bold text-center py-5"><span class="text-green-500">Forex</span> Partners Programme</h1>
+  <p class="mt-2 text-gray-400 text-center mt-10">Check out the growth opportunities with Forex's affiliate program</p>
+
+  <div class="overflow-x-auto mt-10">
+    <table class="w-full min-w-[1300px] border-separate border-spacing-y-2 text-center">
+      <thead class="text-sm">
+        <tr>
+          <th class="py-2">Structural<br>Turnover</th>
+          <th>Beginner</th><th>Partner</th><th>Inviter</th><th>Developer</th>
+          <th>Superior</th><th>Mentor</th><th>Leader</th><th>Top Leader</th>
+          <th>Manager</th><th>Top Manager</th><th>Senior Manager</th>
+          <th>Director</th><th>Gold Director</th><th>Diamond Director</th><th>President</th>
+        </tr>
+      </thead>
+      <tbody class="text-sm">
+        <!-- Structural Turnover Row -->
+        <tr class="hover-highlight">
+          <td class="custom-cell font-semibold">Structural turnover</td>
+          <td>0</td><td>25K</td><td>70K</td><td class="highlight">250K</td>
+          <td>400K</td><td>1M</td><td>2M</td><td>5M</td>
+          <td>7M</td><td>15M</td><td>25M</td><td>35M</td>
+          <td>50M</td><td>75M</td><td>100M</td>
+        </tr>
+
+        <!-- 1 line -->
+        <tr class="hover-highlight">
+          <td class="custom-cell font-semibold">1 line</td>
+          <td>6</td><td>7</td><td>7</td><td class="highlight">8</td>
+          <td>9</td><td>10</td><td>10</td><td>11</td>
+          <td>11</td><td>12</td><td>12</td><td>13</td>
+          <td>14</td><td>15</td>
+        </tr>
+
+        <!-- 2 line -->
+        <tr class="hover-highlight">
+          <td class="custom-cell">2 line</td>
+          <td>2</td><td>3</td><td>3</td><td class="highlight">3</td>
+          <td>3</td><td>4</td><td>5</td><td>6</td>
+          <td>6</td><td>7</td><td>7</td><td>8</td><td>8</td><td>8</td>
+        </tr>
+
+        <!-- Example: more lines like in image -->
+        <tr class="hover-highlight">
+          <td class="custom-cell">3 line</td>
+          <td>1</td><td>1</td><td>2</td><td class="highlight">2</td>
+          <td>2</td><td>2</td><td>2.5</td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">4 line</td>
+          <td>1</td><td>1</td><td>6</td><td class="highlight">5</td>
+          <td>2</td><td>2</td><td>2.5</td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">5 line</td>
+          <td>1</td><td>1</td><td>1.5</td><td class="highlight">3</td>
+          <td>4</td><td>7</td><td>2.5</td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">6 line</td>
+          <td></td><td></td><td></td><td >8</td>
+          <td>2</td><td>2</td><td>2.5</td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">7 line</td>
+          <td></td><td></td><td></td><td ></td>
+          <td>2</td><td>2</td><td>2.5</td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">8 line</td>
+          <td></td><td></td><td></td><td ></td>
+          <td></td><td>2</td><td>2.5</td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">9 line</td>
+          <td></td><td></td><td></td><td ></td>
+          <td></td><td></td><td>2.5</td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">10 line</td>
+          <td></td><td></td><td></td><td ></td>
+          <td></td><td></td><td></td><td>3</td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">11 line</td>
+          <td></td><td></td><td></td><td ></td>
+          <td></td><td></td><td></td><td></td>
+          <td>3</td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">12 line</td>
+          <td></td><td></td></td><td></td><td ></td>
+          <td></td><td></td><td></td><td></td>
+          <td></td><td>4</td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">13 line</td>
+          <td></td><td></td><td></td><td ></td>
+          <td></td><td></td><td></td><td></td>
+          <td></td><td></td><td>5</td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">14 line</td>
+          <td></td><td></td><td></td><td ></td>
+          <td></td><td></td><td></td><td></td>
+          <td></td><td></td><td></td><td>5</td><td>5</td><td>5</td>
+        </tr>
+
+         <tr class="hover-highlight">
+          <td class="custom-cell">15 line</td>
+          <td></td><td></td><td></td><td></td>
+          <td></td><td></td><td></td><td></td>
+          <td></td><td></td><td></td><td></td><td></td><td>5</td>
+        </tr>
+
+        <!-- Continue till line 15 as per image -->
+
+        <!-- Total Row -->
+        <tr class="bg-green-900/30 font-bold">
+          <td class="custom-cell">Total, %</td>
+          <td>11</td><td>13</td><td>15</td><td >16.5</td>
+          <td>18.5</td><td>20</td><td>22</td><td>24</td>
+          <td>26.5</td><td>29</td><td>32.5</td><td>37</td>
+          <td>39</td><td>43</td><td>47</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+
+
+  <!-- footer -->
+
+   <footer class="bg-[#1a1a1a] text-white pt-10 px-4 md:px-12">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-10 pb-10 border-b border-gray-700">
+      
+      <!-- Logo & Description -->
+      <div class="md:col-span-2">
+        <div class="flex items-center space-x-3 mb-4">
+          <img src="images/1.png" alt="Beonbit Logo" class="h-10" />FOREX TRADING
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+          International cryptocurrency company Beonbit is keeping up with the times by combining elements of human professionalism and unmistakable artificial intelligence.
+        </p>
+  
+        <!-- App Download Buttons -->
+        <div class="flex flex-wrap gap-3">
+          <img src="images/12.svg" alt="App Store" class="h-10" />
+          <img src="images/11.svg" alt="Google Play" class="h-10" />
+          <img src="images/13.svg" alt="APK Download" class="h-10" />
+        </div>
+      </div>
+  
+      <!-- Links with hover -->
+      <div>
+        <h4 class="font-bold text-sm mb-4">COMPANY</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— About us</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Documents</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Roadmap</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Contacts</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— FAQ</a></li>
+        </ul>
+      </div>
+  
+      <div>
+        <h4 class="font-bold text-sm mb-4">INVESTMENTS</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— Plans</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— How it works</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— How to start</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Terms and Conditions</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— BeonBit Trade</a></li>
+        </ul>
+      </div>
+  
+      <div>
+        <h4 class="font-bold text-sm mb-4">PARTNERSHIP</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— Referral system</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Leadership program</a></li>
+        </ul>
+  
+        <h4 class="font-bold text-sm mt-6 mb-4">BLOG</h4>
+        <ul class="space-y-2 text-sm text-gray-300">
+          <li><a href="#" class="hover:text-green-500 transition">— News</a></li>
+          <li><a href="#" class="hover:text-green-500 transition">— Media</a></li>
+        </ul>
+      </div>
+    </div>
+  
+    <!-- Bottom Row -->
+    <div class="text-center text-gray-500 text-xs py-4">
+      © 2025 Beonbit PTY. All rights reserved.
+    </div>
+  </footer>
+
+
+<script>
+  const buttons = document.querySelectorAll('.currency-btn');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('bg-green-600'));
+      buttons.forEach(b => b.classList.add('bg-transparent'));
+      btn.classList.remove('bg-transparent');
+      btn.classList.add('bg-green-600');
+    });
+  });
+</script>
+
+ <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuBtn = document.getElementById("menu-btn");
+        const menu = document.getElementById("menu");
+
+        // Toggle mobile menu
+        menuBtn.addEventListener("click", () => {
+          menu.classList.toggle("-translate-x-full");
+          menu.classList.toggle("translate-x-0");
+        });
+
+        // Toggle submenus
+        document.querySelectorAll(".toggle-submenu").forEach((button) => {
+          button.addEventListener("click", () => {
+            const submenu = button.nextElementSibling;
+            submenu.classList.toggle("hidden");
+          });
+        });
+      });
+    </script>
+
+ <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+      integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+      crossorigin="anonymous"
+    ></script>
+
+
+</body>
+</html>
